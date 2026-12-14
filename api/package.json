@@ -1,0 +1,16 @@
+{
+  "name": "client-portal-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "REST API untuk Client Portal & Project Tracker",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "...": "biarkan isi aslinya"
+  }
+}
